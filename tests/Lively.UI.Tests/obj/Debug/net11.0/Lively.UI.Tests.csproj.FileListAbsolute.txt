@@ -1,0 +1,7 @@
+C:\ECU\Testing\FinalLivelyTesting\lively-core-separation\tests\Lively.UI.Tests\obj\Debug\net11.0\Lively.UI.Tests.csproj.AssemblyReference.cache
+C:\ECU\Testing\FinalLivelyTesting\lively-core-separation\tests\Lively.UI.Tests\obj\Debug\net11.0\Lively.UI.Tests.GeneratedMSBuildEditorConfig.editorconfig
+C:\ECU\Testing\FinalLivelyTesting\lively-core-separation\tests\Lively.UI.Tests\obj\Debug\net11.0\Lively.UI.Tests.gentestingplatformentrypointinputcache.cache
+C:\ECU\Testing\FinalLivelyTesting\lively-core-separation\tests\Lively.UI.Tests\obj\Debug\net11.0\Lively.UI.Tests.genautoregisteredextensionsinputcache.cache
+C:\ECU\Testing\FinalLivelyTesting\lively-core-separation\tests\Lively.UI.Tests\obj\Debug\net11.0\Lively.UI.Tests.AssemblyInfoInputs.cache
+C:\ECU\Testing\FinalLivelyTesting\lively-core-separation\tests\Lively.UI.Tests\obj\Debug\net11.0\Lively.UI.Tests.AssemblyInfo.cs
+C:\ECU\Testing\FinalLivelyTesting\lively-core-separation\tests\Lively.UI.Tests\obj\Debug\net11.0\Lively.UI.Tests.csproj.CoreCompileInputs.cache
